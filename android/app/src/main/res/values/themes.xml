@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Wrennote" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#1E4A3D</item>
+        <item name="android:navigationBarColor">#D9DAD0</item>
+        <item name="android:windowBackground">#D9DAD0</item>
+    </style>
+</resources>

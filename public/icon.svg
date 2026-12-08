@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#1e4a3d"/>
+  <rect x="20" y="22" width="88" height="84" rx="14" fill="#f3ecdf" stroke="#c8c7ba" stroke-width="3"/>
+  <path d="M34 48 H82 M34 64 H92 M34 80 H68" stroke="#8b968d" stroke-width="4" stroke-linecap="round"/>
+  <!-- Cute teal wren perched on top of the paper -->
+  <g transform="translate(66, 16)">
+    <path d="M12 22 C8 14, 15 6, 24 8 C31 10, 35 16, 32 24 C28 30, 16 30, 12 22 Z" fill="#28757a"/>
+    <path d="M16 20 C17 25, 23 27, 28 24 C25 19, 19 18, 16 20 Z" fill="#d9be98"/>
+    <path d="M31 12 L40 10 L32 16 Z" fill="#1f3532"/>
+    <path d="M10 19 L2 10 L6 21 Z" fill="#1e5c60"/>
+    <circle cx="27" cy="12" r="2" fill="#142620"/>
+    <circle cx="27.6" cy="11.4" r="0.6" fill="#ffffff"/>
+    <path d="M19 28 L17 34 M24 28 L25 34" stroke="#1f3532" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

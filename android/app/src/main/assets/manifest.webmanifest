@@ -1,0 +1,30 @@
+{
+  "name": "Wrennote — Quiet Local Notes",
+  "short_name": "Wrennote",
+  "description": "A quiet, lazy free-hand note-taking app stored entirely on your device.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#d9dad0",
+  "theme_color": "#1e4a3d",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

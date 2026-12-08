@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/assets/www/
+android/keystore/
+android/keystore.properties
+android/local.properties
+src-tauri/target/
+dist-releases/
